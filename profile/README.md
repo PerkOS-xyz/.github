@@ -10,7 +10,9 @@
 
 ## What this org is
 
-Infrastructure for running AI agent teams that serve small businesses. The product is [perkos.xyz](https://perkos.xyz), and this org holds the systems that make it work.
+PerkOS AI is the platform at [perkos.xyz](https://perkos.xyz) where a small business gets a team of AI agents. Sparky, the coordinator, turns a goal into tasks on a shared board, specialist agents do the work, and the owner approves every result. Teams run on your own computers with PerkOS Runtime, or in PerkOS Cloud.
+
+This org holds the infrastructure behind it: the systems that run those agent teams.
 
 **Rails:** Identity · Payments · Coordination · Validation
 
