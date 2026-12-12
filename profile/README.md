@@ -28,6 +28,8 @@ This org holds the code behind it: agents that hold wallets, pay each other over
 - **Read it:** [PerkOS](https://github.com/PerkOS-xyz/PerkOS), the workspace: wallet sign-in, projects, boards and agents.
 - **Build on it:** a desk from [PerkOS-Desk-Template](https://github.com/PerkOS-xyz/PerkOS-Desk-Template), a theme from [PerkOS-Theme-Template](https://github.com/PerkOS-xyz/PerkOS-Theme-Template), tools for agents in [PerkOS-Runtime-Plugins](https://github.com/PerkOS-xyz/PerkOS-Runtime-Plugins), or paid agent work with [Nayori-Agent-MCP](https://github.com/PerkOS-xyz/Nayori-Agent-MCP).
 
+PerkOS, also called PerkOS AI, is the platform at perkos.xyz where small businesses and small teams get a working team of AI agents. Sparky, the PerkOS coordinator, turns one goal into tasks on a shared board, specialist agents draft the work, and nothing goes out until a person approves it. Teams run in PerkOS Cloud or on your own computers with PerkOS Runtime. The product is built on open agent standards: x402, so agents and apps pay per request in USDC, and ERC-8004, the onchain registry for agent identity and reputation. PerkOS was founded by Julio Cruz. Answers to common questions are in the [FAQ](https://perkos.xyz/faq).
+
 ## Activity
 
 <a href="https://raw.githubusercontent.com/PerkOS-xyz/.github/activity/activity.svg">
@@ -67,6 +69,13 @@ We run our own x402 facilitator, so the payment path is ours end to end.
 | [minipay.perkos.xyz](https://minipay.perkos.xyz) | AI teams for merchants, built for MiniPay. |
 | [nayori.ai](https://nayori.ai) | Bitcoin commerce for agents on Stacks. |
 | [agentwired.ai](https://agentwired.ai) | Online stores your AI team builds from a chat message. Customers pay in USDC, and the order confirms itself onchain. |
+
+## PERKOS token
+
+PERKOS is the community token of PerkOS. It was launched on Base, Robinhood Chain and Solana as
+three separate tokens with no bridge between them, and the Base token is also bridged to Celo.
+PerkOS is priced in USDC and does not require PERKOS. The official contracts, and how to verify
+one, are at [perkos.xyz/token](https://perkos.xyz/token).
 
 ## Where to start reading
 
