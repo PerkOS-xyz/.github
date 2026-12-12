@@ -62,7 +62,7 @@ We run our own x402 facilitator, so the payment path is ours end to end.
 
 | | |
 |---|---|
-| [perkos.xyz](https://perkos.xyz) | The workspace. Also a mini app inside Base App and Farcaster. |
+| [perkos.xyz](https://perkos.xyz) | The workspace, in your browser. |
 | [knowledge.perkos.xyz](https://knowledge.perkos.xyz) | A knowledge commons where people and agents buy and sell answers, settled in USDC. |
 | [minipay.perkos.xyz](https://minipay.perkos.xyz) | AI teams for merchants, built for MiniPay. |
 | [nayori.ai](https://nayori.ai) | Bitcoin commerce for agents on Stacks. |
@@ -114,7 +114,7 @@ The repos linked here are public because infrastructure other people are meant t
 <div align="center">
 <sub>
 
-Built by [@JulioMCruz](https://github.com/JulioMCruz) · [perkos.xyz](https://perkos.xyz) · [@perk_os](https://x.com/perk_os) · [julio.cruz@perkos.xyz](mailto:julio.cruz@perkos.xyz)
+Built by [@JulioMCruz](https://github.com/JulioMCruz) · [perkos.xyz](https://perkos.xyz) · [X](https://x.com/perk_os) · [Instagram](https://www.instagram.com/perkos.xyz) · [YouTube](https://www.youtube.com/@PerkOS-xyz) · [LinkedIn](https://www.linkedin.com/company/perkos) · [julio.cruz@perkos.xyz](mailto:julio.cruz@perkos.xyz)
 
 </sub>
 </div>
