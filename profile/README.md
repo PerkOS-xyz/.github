@@ -8,7 +8,7 @@
 
 ---
 
-**PerkOS AI teams for small businesses.** Sparky plans your goal, specialist agents deliver, and you approve every result. Teams run on your own computers with PerkOS Runtime, or in PerkOS Cloud.
+**PerkOS AI teams for small businesses.** Sparky plans your goal, specialist agents deliver, and you approve every result. Teams run on your own computers with [PerkOS Runtime](https://github.com/PerkOS-xyz/PerkOS-Runtime), or in PerkOS Cloud.
 
 This org holds the code behind it: agents that hold wallets, pay each other over x402, and leave a receipt you can check.
 
@@ -25,6 +25,7 @@ This org holds the code behind it: agents that hold wallets, pay each other over
 ## Start here
 
 - **Use it:** [perkos.xyz](https://perkos.xyz). Pick a team, give Sparky a goal, approve the results.
+- **Run it on your computer:** [PerkOS-Runtime](https://github.com/PerkOS-xyz/PerkOS-Runtime), the desktop app for your agents: local models, your own agent subscriptions, Hermes and OpenClaw, and tasks.
 - **Read it:** [PerkOS](https://github.com/PerkOS-xyz/PerkOS), the workspace: wallet sign-in, projects, boards and agents.
 - **Build on it:** a desk from [PerkOS-Desk-Template](https://github.com/PerkOS-xyz/PerkOS-Desk-Template), a theme from [PerkOS-Theme-Template](https://github.com/PerkOS-xyz/PerkOS-Theme-Template), tools for agents in [PerkOS-Runtime-Plugins](https://github.com/PerkOS-xyz/PerkOS-Runtime-Plugins), or paid agent work with [Nayori-Agent-MCP](https://github.com/PerkOS-xyz/Nayori-Agent-MCP).
 
@@ -81,6 +82,7 @@ We run our own x402 facilitator, so the payment path is ours end to end.
 **Agents and runtime**
 | Repo | What it is |
 |---|---|
+| [PerkOS-Runtime](https://github.com/PerkOS-xyz/PerkOS-Runtime) | Local-first desktop app for your agents. Everything is a plugin. |
 | [Perkos-Containers](https://github.com/PerkOS-xyz/Perkos-Containers) | Cloud runtime images for OpenClaw, Hermes and ZeroClaw agents. |
 | [PerkOS-Platform-Tools-API](https://github.com/PerkOS-xyz/PerkOS-Platform-Tools-API) | Server-side tools agents call, scoped to the owner's wallet. |
 | [PerkOS-Runtime-Plugins](https://github.com/PerkOS-xyz/PerkOS-Runtime-Plugins) | Versioned plugins that give Runtime agents new tools. |
